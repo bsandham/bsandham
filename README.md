@@ -28,11 +28,11 @@ Low-latency C++ - SIMD, Monte Carlo, and quantitative systems.
   </tr>
   <tr>
     <td><a href="https://github.com/bsandham/sobol"><b>sobol</b></a></td>
-    <td>SIMD Sobol sequence generator (C++20 · <code>std::experimental::simd</code>)</td>
+    <td>SIMD Sobol sequence generator (C++23 · <code>std::experimental::simd</code>)</td>
   </tr>
   <tr>
     <td><a href="https://github.com/bsandham/simd_mc"><b>simd_mc</b></a></td>
-    <td>Barrier-option Monte Carlo pricing via SIMD</td>
+    <td>Barrier-option Monte Carlo pricing via SIMD  · <code>std::experimental::simd</code></td>
   </tr>
   <tr>
     <td><a href="https://github.com/bsandham/goost"><b>goost</b></a></td>
