@@ -23,10 +23,6 @@ Low-latency C++ - SIMD, Monte Carlo, and quantitative systems.
     <td>Core privacy coin - wallet tooling contributions</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/haveno-dex/haveno"><b>Haveno</b></a></td>
-    <td>Monero-based P2P exchange - trade fix</td>
-  </tr>
-  <tr>
     <td><a href="https://github.com/bsandham/sobol"><b>sobol</b></a></td>
     <td>SIMD Sobol sequence generator (C++23 · <code>std::experimental::simd</code>)</td>
   </tr>
