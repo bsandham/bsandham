@@ -1,6 +1,6 @@
 <h1 align="center">Ben Sandham</h1>
 
-<p align="center"><sub>ultra-low-latency C++ · Morgan Stanley</sub></p>
+<p align="center"><sub>ultra-low-latency C++ · Wall St</sub></p>
 
 <p align="center">
   <a href="https://github.com/bsandham">github</a> ·
