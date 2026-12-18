@@ -1,6 +1,6 @@
 <h1 align="center">Ben Sandham</h1>
 
-<p align="center"><sub>ultra-low-latency C++ · Wall St</sub></p>
+<p align="center"><sub>ultra-low-latency C++</sub></p>
 
 <p align="center">
   <a href="https://github.com/bsandham">github</a> ·
@@ -29,6 +29,10 @@ Low-latency C++ - SIMD, Monte Carlo, and quantitative systems.
   <tr>
     <td><a href="https://github.com/bsandham/simd_mc"><b>simd_mc</b></a></td>
     <td>Barrier-option Monte Carlo pricing via SIMD  · <code>std::experimental::simd</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/bsandham/cuda_mc"><b>cuda_mc</b></a></td>
+    <td>Barrier-option Monte Carlo pricing, implemented in CUDA, with optimisations from simd_mc</td>
   </tr>
   <tr>
     <td><a href="https://github.com/bsandham/goost"><b>goost</b></a></td>
