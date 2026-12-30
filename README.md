@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/bsandham">github</a> ·
-  <a href="mailto:sandhambenjamin@gmail.com">email</a>
+  <a href="mailto:ben@aaa.ac">ben@aaa.ac</a>
 </p>
 
 ---
